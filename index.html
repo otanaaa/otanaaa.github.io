@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yinuo Bai</title>
+  <meta name="description" content="Personal page of Yinuo Bai" />
+  <meta name="author" content="Yinuo Bai" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+  </button>
+
+  <main class="container">
+    <!-- Header -->
+    <header class="hero">
+      <div class="hero-text">
+        <h1>Yinuo Bai</h1>
+        <p class="tagline">Undergraduate Researcher · 3D Vision &amp; Spatial Intelligence</p>
+        <p class="affiliation">
+          School of Information Science and Technology<br />
+          <a href="https://www.shanghaitech.edu.cn/" target="_blank" rel="noopener">ShanghaiTech University</a>
+        </p>
+        <p class="advisors">
+          Advised by
+          <a href="https://www.yu-jingyi.com/" target="_blank" rel="noopener">Prof. Jingyi Yu</a>
+          and
+          <a href="https://cseweb.ucsd.edu/~jigu/" target="_blank" rel="noopener">Prof. Jiayuan Gu</a>.
+        </p>
+
+        <ul class="links">
+            <li>
+              <a href="mailto:baiyn2022@shanghaitech.edu.cn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                Email
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/otanaaa" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                GitHub
+              </a>
+            </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user=9VoenOYAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/><path d="m2 10 10-5 10 5-10 5z"/></svg>
+              Google Scholar
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="section">
+      <h2>About</h2>
+      <p>
+        I am a senior undergraduate at ShanghaiTech University, expecting to graduate in
+        June 2026. My research interests lie in 3D vision, part-aware scene understanding,
+        and generative models. I am fortunate to be advised by
+        Prof. Jingyi Yu and Prof. Jiayuan Gu.
+      </p>
+    </section>
+
+    <!-- Publications -->
+    <section class="section">
+      <h2>Publications</h2>
+      <p class="muted note">* denotes equal contribution.</p>
+
+      <article class="pub">
+        <a class="pub-thumb" href="https://otanaaa.github.io/PARSE-project-page/" target="_blank" rel="noopener">
+          <img src="imgs/parse.png" alt="PARSE teaser" loading="lazy" />
+        </a>
+        <div class="pub-body">
+          <h3 class="pub-title">
+            <a href="https://otanaaa.github.io/PARSE-project-page/" target="_blank" rel="noopener">
+              PARSE: Part-Aware Relational Spatial Modeling
+            </a>
+          </h3>
+          <p class="pub-authors">
+            <strong>Yinuo Bai</strong>, Peijun Xu, Kuixiang Shao, Yuyang Jiao,
+            Jingxuan Zhang, Kaixin Yao, Jiayuan Gu, Jingyi Yu
+          </p>
+          <p class="pub-venue"><em>CVPR 2026</em></p>
+          <p class="pub-links">
+            <a href="https://otanaaa.github.io/PARSE-project-page/" target="_blank" rel="noopener">Project</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pub">
+        <a class="pub-thumb" href="https://sites.google.com/view/bang7355608" target="_blank" rel="noopener">
+          <img src="imgs/bang.jpg" alt="BANG teaser" loading="lazy" />
+        </a>
+        <div class="pub-body">
+          <h3 class="pub-title">
+            <a href="https://sites.google.com/view/bang7355608" target="_blank" rel="noopener">
+              BANG: Dividing 3D Assets via Generative Exploded Dynamics
+            </a>
+          </h3>
+          <p class="pub-authors">
+            Longwen Zhang, Qixuan Zhang, Haoran Jiang, <strong>Yinuo Bai</strong>,
+            Wei Yang, Lan Xu, Jingyi Yu
+          </p>
+          <p class="pub-venue"><em>ACM Transactions on Graphics (SIGGRAPH 2025)</em></p>
+          <p class="pub-links">
+            <a href="https://sites.google.com/view/bang7355608" target="_blank" rel="noopener">Project</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pub">
+        <a class="pub-thumb" href="https://l-avenir.github.io/SPREAD/" target="_blank" rel="noopener">
+          <img src="imgs/spread.png" alt="SPREAD teaser" loading="lazy" />
+        </a>
+        <div class="pub-body">
+          <h3 class="pub-title">
+            <a href="https://l-avenir.github.io/SPREAD/" target="_blank" rel="noopener">
+              SPREAD: Spatial-Physical Reasoning via Geometry-Aware Diffusion
+            </a>
+          </h3>
+          <p class="pub-authors">
+            Minzhang Li*, Kuixiang Shao*, Xuebing Li, Yuyang Jiao,
+            <strong>Yinuo Bai</strong>, Hengan Zhou, Sixian Shen
+          </p>
+          <p class="pub-venue"><em>CVPR 2026</em></p>
+          <p class="pub-links">
+            <a href="https://l-avenir.github.io/SPREAD/" target="_blank" rel="noopener">Project</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Education -->
+    <!-- <section class="section">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li>
+          <span class="time">2022 &ndash; 2026</span>
+          <div>
+            <strong>B.Eng. in Computer Science</strong>,
+            ShanghaiTech University
+          </div>
+        </li>
+      </ul>
+    </section> -->
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Yinuo Bai &middot; Explore. Create. Share.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
